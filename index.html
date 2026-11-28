@@ -103,7 +103,11 @@
         <a href="index.html#register" class="block text-xs font-bold text-pink-600 py-1.5">Join Classes</a>
     </div>
 </header>
-
+<a href="https://www.instagram.com/dancewith.sheetal/" target="_blank" rel="noopener noreferrer"
+   class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-amber-500 via-pink-600 to-purple-600 text-white text-xs font-bold shadow-sm hover:opacity-95 transition">
+    <i class="fa-brands fa-instagram text-sm"></i>
+    <span>Follow on Instagram</span>
+</a>
     <!-- Hero Section -->
     <section class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-pink-950 to-rose-950 text-white py-20 px-4 sm:px-6">
         <div class="absolute -right-20 -top-20 w-96 h-96 bg-pink-500/10 rounded-full blur-3xl pointer-events-none"></div>
@@ -171,7 +175,7 @@
                         Nurturing Dance Talent Across Navi Mumbai
                     </h2>
                     <p class="text-sm text-slate-600 mt-3 leading-relaxed">
-                        Led by <strong>Sheetal Khairnar</strong>, Swanandi Kala Manch brings structured classical, semi-classical, and traditional folk dance training to students and cultural enthusiasts across all major Navi Mumbai nodes.
+                        Led by <strong>Sheetal Khairnar</strong>, Swanandi Kala Manch brings structured semi-classical, bollywood, freestyle and traditional folk dance training to students and cultural enthusiasts across all major Navi Mumbai nodes.
                     </p>
                 </div>
 
@@ -267,6 +271,21 @@
 
     <!-- Footer -->
     <footer class="bg-white border-t border-slate-100 mt-20 py-8 text-center text-xs text-slate-400 space-y-2">
+        <button type="button" onclick="window.referSwanandi()"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition shadow-sm">
+            <i class="fa-brands fa-whatsapp text-sm"></i>
+            <span>Refer a Friend on WhatsApp</span>
+        </button>
+
+        <script>
+        window.referSwanandi = function() {
+            const instagramUrl = "https://www.instagram.com/dancewith.sheetal/";
+            const websiteUrl = "https://swanandi.letsdoit.co.in/";
+            const referralText = `Check out *Swanandi Kala Manch* (dance academy in Navi Mumbai led by Sheetal Khairnar) for classical, semi-classical & folk dance classes!\n\n🌐 Website & Registration: ${websiteUrl}\n📸 Instagram Reels & Updates: ${instagramUrl}`;
+            window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(referralText)}`, "_blank");
+        };
+        </script>
+
         <p>&copy; 2026 Swanandi Kala Manch. All rights reserved.</p>
         <p class="text-[11px]">Founder & Lead Choreographer: Sheetal Khairnar</p>
     </footer>
