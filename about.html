@@ -3,7 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us & Awards - Swanandi Kala Manch</title>
+
+    <!-- Local SEO Optimized Title & Meta Tags -->
+    <title>About Swanandi Kala Manch & Awards | Dance Academy in Navi Mumbai</title>
+    <meta name="description" content="Learn about Swanandi Kala Manch, a leading dance academy in Navi Mumbai founded by Sheetal Khairnar. Serving Vashi, Nerul, Seawoods, CBD Belapur, Kharghar, and Airoli with classical, folk, and Bollywood dance training.">
+    <meta name="keywords" content="Swanandi Kala Manch, Sheetal Khairnar, Dance Academy in Navi Mumbai, Dance Classes Vashi, Dance Classes Nerul, Kharghar Dance School, Classical and Bollywood Dance Navi Mumbai">
+    <link rel="canonical" href="https://swanandi.letsdoit.co.in/about.html">
+
+    <!-- WhatsApp & Social Sharing Preview Tags -->
+    <meta property="og:title" content="About Swanandi Kala Manch | Dance Academy in Navi Mumbai">
+    <meta property="og:description" content="Founded by Sheetal Khairnar in Navi Mumbai—nurturing dancers across Vashi, Nerul, Kharghar, and Belapur.">
+    <meta property="og:url" content="https://swanandi.letsdoit.co.in/about.html">
+    <meta property="og:type" content="website">
+
+    <!-- Google Tag Manager (Matching index.html) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NLFSSVPN"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+
+    <!-- Google Local Business Structured Data (Schema.org for Navi Mumbai SEO) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "DanceSchool",
+      "name": "Swanandi Kala Manch",
+      "founder": {
+        "@type": "Person",
+        "name": "Sheetal Khairnar"
+      },
+      "description": "Premier dance academy in Navi Mumbai led by Sheetal Khairnar, offering classical, semi-classical, folk, and Bollywood dance training for kids and adults.",
+      "url": "https://swanandi.letsdoit.co.in/about.html",
+      "areaServed": [
+        { "@type": "City", "name": "Navi Mumbai" },
+        { "@type": "AdministrativeArea", "name": "Vashi" },
+        { "@type": "AdministrativeArea", "name": "Nerul" },
+        { "@type": "AdministrativeArea", "name": "Seawoods" },
+        { "@type": "AdministrativeArea", "name": "CBD Belapur" },
+        { "@type": "AdministrativeArea", "name": "Kharghar" },
+        { "@type": "AdministrativeArea", "name": "Koparkhairane" },
+        { "@type": "AdministrativeArea", "name": "Airoli" }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Navi Mumbai",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      }
+    }
+    </script>
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -15,27 +66,27 @@
     <header class="bg-white/90 backdrop-blur-md border-b border-slate-100 sticky top-0 z-50">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center">
             <!-- Brand Logo -->
-            <div class="flex items-center space-x-3">
+            <a href="index.html" class="flex items-center space-x-3">
                 <div class="bg-gradient-to-tr from-pink-600 to-rose-500 text-white p-2.5 rounded-2xl font-bold shadow-lg shadow-pink-500/20 flex items-center justify-center w-10 h-10">
                     <i class="fa-solid fa-music text-sm"></i>
                 </div>
                 <div>
-                    <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900 leading-none">Swanandi Kala Manch<span class="text-pink-600">.</span></h1>
-                    <p class="text-[10px] font-semibold text-slate-400 tracking-wide uppercase mt-0.5">Led by Sheetal Khairnar</p>
+                    <span class="block text-base sm:text-lg font-extrabold tracking-tight text-slate-900 leading-none">Swanandi Kala Manch<span class="text-pink-600">.</span></span>
+                    <p class="text-[10px] font-semibold text-slate-400 tracking-wide uppercase mt-0.5">Navi Mumbai • Led by Sheetal Khairnar</p>
                 </div>
-            </div>
+            </a>
 
             <!-- Desktop Navigation Links -->
             <nav class="hidden md:flex items-center gap-6 text-xs font-bold text-slate-600">
                 <a href="index.html" class="hover:text-pink-600 transition">Home</a>
-                <a href="about.html" class="hover:text-pink-600 transition">About Academy</a>
+                <a href="about.html" class="text-pink-600 transition">About Academy</a>
                 <a href="index.html#events" class="hover:text-pink-600 transition">Events</a>
                 <a href="index.html#register" class="px-4 py-2 bg-pink-600 text-white rounded-xl shadow-md shadow-pink-600/20 hover:bg-pink-500 transition">Join Classes</a>
             </nav>
 
             <!-- Mobile Menu Button -->
             <div class="md:hidden flex items-center">
-                <button onclick="window.toggleMobileMenu()" class="w-10 h-10 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center text-sm focus:outline-none">
+                <button onclick="window.toggleMobileMenu()" aria-label="Toggle Menu" class="w-10 h-10 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center text-sm focus:outline-none">
                     <i class="fa-solid fa-bars"></i>
                 </button>
             </div>
@@ -44,7 +95,7 @@
         <!-- Mobile Dropdown Menu (Hidden by default) -->
         <div id="mobileMenu" class="hidden md:hidden border-t border-slate-100 bg-white px-6 py-4 space-y-3 shadow-xl">
             <a href="index.html" class="block text-xs font-bold text-slate-700 hover:text-pink-600 py-1.5">Home</a>
-            <a href="about.html" class="block text-xs font-bold text-slate-700 hover:text-pink-600 py-1.5">About Academy</a>
+            <a href="about.html" class="block text-xs font-bold text-pink-600 py-1.5">About Academy</a>
             <a href="index.html#events" class="block text-xs font-bold text-slate-700 hover:text-pink-600 py-1.5">Events</a>
             <a href="index.html#register" class="block text-xs font-bold text-pink-600 py-1.5">Join Classes</a>
         </div>
@@ -63,11 +114,11 @@
                             <div class="w-16 h-16 bg-pink-500/20 text-pink-300 rounded-2xl flex items-center justify-center mx-auto text-2xl border border-pink-400/30 backdrop-blur-md">
                                 <i class="fa-solid fa-award"></i>
                             </div>
-                            <h4 class="text-xl font-black tracking-tight">Sheetal Khairnar</h4>
+                            <h3 class="text-xl font-black tracking-tight">Sheetal Khairnar</h3>
                             <p class="text-xs text-pink-200 font-semibold uppercase tracking-wider">Founder & Lead Choreographer</p>
                             <div class="pt-4">
                                 <span class="inline-block bg-white/10 backdrop-blur-md text-white text-[10px] font-bold px-3.5 py-1.5 rounded-full border border-white/20">
-                                    Swanandi Kala Manch
+                                    Swanandi Kala Manch • Navi Mumbai
                                 </span>
                             </div>
                         </div>
@@ -76,23 +127,27 @@
 
                 <div class="lg:col-span-7 space-y-5">
                     <span class="inline-flex items-center gap-1.5 bg-pink-50 text-pink-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider border border-pink-100">
-                        <i class="fa-solid fa-heart text-[10px]"></i> Our Legacy & Vision
+                        <i class="fa-solid fa-location-dot text-[10px]"></i> Navi Mumbai Dance Academy
                     </span>
-                    <h3 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight leading-snug">Empowering Lives Through Passionate Movement and Grace.</h3>
+                    <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight leading-snug">Empowering Lives Through Passionate Movement and Grace in Navi Mumbai.</h2>
                     <p class="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                        Founded under the visionary leadership of <strong class="text-slate-900">Sheetal Khairnar</strong>, <strong class="text-slate-900">Swanandi Kala Manch</strong> has grown into a vibrant cultural hub dedicated to nurturing artistic expression. Whether through energetic Bollywood choreography, expressive freestyle, or building foundational confidence in young minds, our academy stands for discipline, joy, and technical precision.
+                        Founded in <strong class="text-slate-900">Navi Mumbai</strong> under the visionary leadership of <strong class="text-slate-900">Sheetal Khairnar</strong>, <strong class="text-slate-900">Swanandi Kala Manch</strong> has grown into a vibrant cultural hub dedicated to nurturing artistic expression. From classical, semi-classical, and traditional folk dance to energetic Bollywood choreography and freestyle, our academy stands for discipline, joy, and technical precision.
                     </p>
                     <p class="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                        We believe that dance is for everyone. By offering both structured offline studio training and live interactive online sessions, we bridge distances to bring high-quality choreography straight to your screens and stages.
+                        We welcome kids, beginners, and adult dance enthusiasts across <strong class="text-slate-900">Vashi, Nerul, Seawoods, CBD Belapur, Kharghar, Koparkhairane, and Airoli</strong>. By offering both structured offline studio batches in Navi Mumbai and live interactive online sessions, we prepare students for cultural festivals, competitions, and stage showcases.
                     </p>
 
-                    <div class="grid grid-cols-2 gap-4 pt-4 border-t border-slate-100">
+                    <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-100">
                         <div>
-                            <p class="text-2xl font-black text-pink-600">100%</p>
+                            <p class="text-xl sm:text-2xl font-black text-pink-600">100%</p>
                             <p class="text-[11px] font-bold text-slate-500 uppercase tracking-wide mt-0.5">Dedicated Training</p>
                         </div>
                         <div>
-                            <p class="text-2xl font-black text-pink-600">Online/Offline</p>
+                            <p class="text-xl sm:text-2xl font-black text-pink-600">Navi Mumbai</p>
+                            <p class="text-[11px] font-bold text-slate-500 uppercase tracking-wide mt-0.5">All Major Nodes</p>
+                        </div>
+                        <div>
+                            <p class="text-xl sm:text-2xl font-black text-pink-600">Online/Offline</p>
                             <p class="text-[11px] font-bold text-slate-500 uppercase tracking-wide mt-0.5">Flexible Batches</p>
                         </div>
                     </div>
@@ -104,7 +159,7 @@
         <section class="space-y-8">
             <div class="text-center space-y-2">
                 <h3 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">Awards & Recognition</h3>
-                <p class="text-xs sm:text-sm text-slate-500">Celebrating excellence, dedication, and leadership in dance choreography under Sheetal Khairnar.</p>
+                <p class="text-xs sm:text-sm text-slate-500">Celebrating excellence, cultural performances, and leadership in dance choreography across Navi Mumbai and Maharashtra under Sheetal Khairnar.</p>
             </div>
 
             <div id="awardsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -114,13 +169,51 @@
             </div>
         </section>
 
+        <!-- Navi Mumbai Areas & CTA Banner -->
+        <section class="bg-gradient-to-tr from-pink-600 to-rose-500 rounded-3xl p-8 sm:p-10 text-white shadow-xl shadow-pink-600/20 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="space-y-2 text-center md:text-left max-w-xl">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-pink-100">
+                    <i class="fa-solid fa-location-dot mr-1"></i> Vashi • Nerul • Seawoods • CBD Belapur • Kharghar • Airoli
+                </p>
+                <h3 class="text-xl sm:text-2xl font-black tracking-tight">Ready to Start Your Dance Journey in Navi Mumbai?</h3>
+                <p class="text-xs sm:text-sm text-pink-100 leading-relaxed">
+                    Register online for kids or adult batches, or refer a friend in Navi Mumbai to join Swanandi Kala Manch.
+                </p>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+                <a href="index.html#register" class="px-5 py-3 bg-white text-pink-600 font-extrabold rounded-xl text-xs hover:bg-pink-50 transition shadow-md">
+                    Register for Classes
+                </a>
+                <button type="button" onclick="window.referSwanandi()" class="px-5 py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-xs transition shadow-md inline-flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-sm"></i> Refer a Friend
+                </button>
+            </div>
+        </section>
+
     </main>
 
     <!-- Footer -->
-    <footer class="bg-white border-t border-slate-100 mt-20 py-8 text-center text-xs text-slate-400 space-y-2">
-        <p>&copy; 2026 Swanandi Kala Manch. All rights reserved.</p>
+    <footer class="bg-white border-t border-slate-100 mt-20 py-8 text-center text-xs text-slate-400 space-y-3">
+        <div class="flex items-center justify-center gap-3">
+            <a href="https://www.instagram.com/dancewith.sheetal/" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-amber-500 via-pink-600 to-purple-600 text-white text-xs font-bold shadow-sm hover:opacity-95 transition">
+                <i class="fa-brands fa-instagram text-sm"></i>
+                <span>Follow on Instagram</span>
+            </a>
+        </div>
+        <p>&copy; 2026 Swanandi Kala Manch • Navi Mumbai, Maharashtra. All rights reserved.</p>
         <p class="text-[11px]">Founder & Lead Choreographer: Sheetal Khairnar</p>
     </footer>
+
+    <!-- Referral Helper -->
+    <script>
+        window.referSwanandi = function() {
+            const instagramUrl = "https://www.instagram.com/dancewith.sheetal/";
+            const websiteUrl = "https://swanandi.letsdoit.co.in/";
+            const referralText = `Check out *Swanandi Kala Manch* (dance academy in Navi Mumbai led by Sheetal Khairnar) for semi-classical, freestyle, folk & Bollywood dance classes!\n\n🌐 Website & Registration: ${websiteUrl}\n📸 Instagram Reels & Updates: ${instagramUrl}`;
+            window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(referralText)}`, "_blank");
+        };
+    </script>
 
     <!-- About Script -->
     <script type="module" src="about.js"></script>
