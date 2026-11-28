@@ -147,24 +147,7 @@
             </div>
         </section>
 
-        <!-- Registration / Interest Form Section -->
-        <section id="register" class="bg-white p-8 sm:p-10 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 space-y-6">
-            <div class="max-w-xl space-y-2">
-                <span class="inline-flex items-center gap-1.5 bg-pink-50 text-pink-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider border border-pink-100">
-                    <i class="fa-solid fa-user-check text-[10px]"></i> Admissions Open
-                </span>
-                <h3 class="text-2xl font-black text-slate-900 tracking-tight">Register Your Interest / Join Batches</h3>
-                
-                <!-- Dynamic Target Event Banner -->
-                <div id="selectedEventBanner" class="hidden bg-pink-50 border border-pink-100 p-3 rounded-2xl flex items-center justify-between text-xs text-pink-900 font-bold">
-                    <span>Registering for: <span id="targetEventName" class="underline"></span></span>
-                    <button type="button" onclick="window.clearTargetEvent()" class="text-pink-500 hover:text-pink-700 font-bold ml-2">✕ Clear</button>
-                </div>
-
-                <p class="text-xs sm:text-sm text-slate-500">Fill out your preferences below for regular batches or workshops at Swanandi Kala Manch. We will get in touch shortly!</p>
-            </div>
-
-            <!-- Local Navi Mumbai Coverage Section (Boosts Local Search Rankings) -->
+         <!-- Local Navi Mumbai Coverage Section (Boosts Local Search Rankings) -->
         <section id="locations" class="py-14 bg-rose-50/60 border-t border-rose-100">
             <div class="max-w-5xl mx-auto px-4">
                 <div class="text-center max-w-2xl mx-auto mb-10">
@@ -228,6 +211,25 @@
                 </div>
             </div>
         </section>
+        
+        <!-- Registration / Interest Form Section -->
+        <section id="register" class="bg-white p-8 sm:p-10 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 space-y-6">
+            <div class="max-w-xl space-y-2">
+                <span class="inline-flex items-center gap-1.5 bg-pink-50 text-pink-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider border border-pink-100">
+                    <i class="fa-solid fa-user-check text-[10px]"></i> Admissions Open
+                </span>
+                <h3 class="text-2xl font-black text-slate-900 tracking-tight">Register Your Interest / Join Batches</h3>
+                
+                <!-- Dynamic Target Event Banner -->
+                <div id="selectedEventBanner" class="hidden bg-pink-50 border border-pink-100 p-3 rounded-2xl flex items-center justify-between text-xs text-pink-900 font-bold">
+                    <span>Registering for: <span id="targetEventName" class="underline"></span></span>
+                    <button type="button" onclick="window.clearTargetEvent()" class="text-pink-500 hover:text-pink-700 font-bold ml-2">✕ Clear</button>
+                </div>
+
+                <p class="text-xs sm:text-sm text-slate-500">Fill out your preferences below for regular batches or workshops at Swanandi Kala Manch. We will get in touch shortly!</p>
+            </div>
+
+           
 
             <form id="interestForm" onsubmit="window.submitWhatsAppRegistration(event)" class="space-y-4">
                 <div>
